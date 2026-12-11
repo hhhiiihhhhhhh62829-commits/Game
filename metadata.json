@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Well IO",
+  "description": "A 2D multiplayer space evolution .io game where players absorb cosmic debris, evolve through 6 celestial stages from Pebble to Black Hole, and battle via PeerJS WebRTC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
